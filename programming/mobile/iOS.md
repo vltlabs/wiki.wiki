@@ -1,11 +1,13 @@
 # Libraries
 
-## Extensions
-### [ExSwift](https://github.com/pNre/ExSwift)
-A set of Swift extensions for standard types and classes.
+## Contacts
+### [APAddressBook](https://github.com/Alterplay/APAddressBook)
+Wrapper on AddressBook.framework that gives easy access to native address book without pain in a head.
 ```swift
-let array = [1, 2, 3, 4, 5]
-array.find(3)
+let addressBook = APAddressBook()
+addressBook.fieldsMask = APContactField.Phones
+addressBook.loadContacts { (contacts, error) in
+}
 ```
 
 ## Events
@@ -16,11 +18,19 @@ Eventer.subscribe(Events.User.Followed, action: self.onNeedToReload)
 Eventer.publish(Events.User.Followed)
 ```
 
+## Extensions
+### [ExSwift](https://github.com/pNre/ExSwift)
+A set of Swift extensions for standard types and classes.
+```swift
+let array = [1, 2, 3, 4, 5]
+array.find(3)
+```
+
 ## Futures, callbacks
 ### [FutureKit](https://github.com/FutureKit/FutureKit)
 A Swift based Future/Promises Library for IOS and OS X.
 ```swift
-class GeoFinder {
+class MyClass {
 	class func getSmth() -> Future<Int> {
 		let promise = Promise<Int>()
 		SomeClass.methodWithCallback { (result) in
@@ -38,12 +48,17 @@ MyClass.getSmth()
 }
 ```
 
-## Contacts
-### [APAddressBook](https://github.com/Alterplay/APAddressBook)
-Wrapper on AddressBook.framework that gives easy access to native address book without pain in a head.
+## Images
+### [SDWebImage](https://github.com/rs/SDWebImage)
+Asynchronous image downloader with cache support as a UIImageView category.
 ```swift
-let addressBook = APAddressBook()
-addressBook.fieldsMask = APContactField.Phones
-addressBook.loadContacts { (contacts, error) in
-}
+photoView.sd_setImageWithURL(NSURL(string: photo))
+```
+
+## HUD
+### [SVProgressHUD](https://github.com/TransitApp/SVProgressHUD)
+A clean and lightweight progress HUD for your iOS app.
+```swift
+SVProgressHUD.showWithStatus("Saving...")
+SVProgressHUD.dismiss()
 ```
