@@ -48,6 +48,17 @@ MyClass.getSmth()
 }
 ```
 
+## HTTP
+### [Net](https://github.com/nghialv/Net)
+Http Request wrapper written in Swift.
+```swift
+let net = Net(baseUrlString: "https://api.foursquare.com/v2")
+var params:[String:AnyObject] = ["client_id": FoursquareClientId, "client_secret": FoursquareClientSecret, "v": "20150702"]
+GET("/venues/search", params: params, successHandler: { response in
+}, failureHandler: { error in
+}
+```
+
 ## Images
 ### [SDWebImage](https://github.com/rs/SDWebImage)
 Asynchronous image downloader with cache support as a UIImageView category.
