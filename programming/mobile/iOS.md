@@ -104,17 +104,17 @@ GET("/venues/search", params: params, successHandler: { response in
 }
 ```
 
-## Images
-### [SDWebImage](https://github.com/rs/SDWebImage)
-Asynchronous image downloader with cache support as a UIImageView category.
-```swift
-photoView.sd_setImageWithURL(NSURL(string: photo))
-```
-
 ## HUD
 ### [SVProgressHUD](https://github.com/TransitApp/SVProgressHUD)
 A clean and lightweight progress HUD for your iOS app.
 ```swift
 SVProgressHUD.showWithStatus("Saving...")
 SVProgressHUD.dismiss()
+```
+
+## Images
+### [SDWebImage](https://github.com/rs/SDWebImage)
+Asynchronous image downloader with cache support as a UIImageView category.
+```swift
+photoView.sd_setImageWithURL(NSURL(string: photo))
 ```
