@@ -11,9 +11,9 @@ Xcode by default creates bad project structure, you should change it to somethin
 
 **&nbsp;&nbsp;&nbsp;&nbsp;└ controllers**
 
-&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Your UIViewControllers are here.
-
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;└ SomeUIViewController.swift
+
+&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Your UIViewControllers are here.
 
 **&nbsp;&nbsp;&nbsp;&nbsp;└ views**
 
