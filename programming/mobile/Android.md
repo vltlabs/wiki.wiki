@@ -1,15 +1,43 @@
 # Libraries
 
+## Events
+### [EventBus](https://github.com/greenrobot/EventBus)
+Android optimized event bus that simplifies communication between Activities, Fragments, Threads, Services, etc.
+```gradle
+compile 'de.greenrobot:eventbus:2.4.0'
+```
+```java
+public abstract class OneActivity extends AppCompatActivity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(layout());
+        //subscribe to events
+        EventBus.getDefault().register(this);
+    }
+    public void onEvent(MyEvent event) {
+        // event processing
+    }
+ }
+ public abstract class SeconActivity extends AppCompatActivity {
+    void onBtnClick() {
+        // publish event
+        EventBus.getDefault().post(MyEvent);
+    }
+}
+```
+
 ## Futures, callbacks
 ### [JDeferred](https://github.com/jdeferred/jdeferred)
 Java Deferred/Promise library similar to JQuery's Deferred Object.
 
 ## HTTP
 ### [Ion](https://github.com/koush/ion)
+Android Asynchronous Networking and Image Loading.
 ```gradle
 compile 'com.koushikdutta.ion:ion:2.1.6'
 ```
-```swift
+```java
 Ion.with(context).load("GET", url)
  	.setJsonObjectBody(json).asString()
        .setCallback(new FutureCallback<String>() {
@@ -22,3 +50,25 @@ Ion.with(context).load("GET", url)
 ## HUD
 ### [Materialish-progress](https://github.com/pnikosis/materialish-progress)
 A material style progress wheel compatible with 2.3.
+```gradle
+compile 'com.pnikosis:materialish-progress:1.5'
+```
+```xml
+<com.pnikosis.materialishprogress.ProgressWheel
+        android:id="@+id/hud"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true"
+        android:background="@color/hud_background"
+        android:visibility="gone"
+        android:clickable="true"
+        app:matProg_barColor="@color/hud_color"
+        app:matProg_barWidth="@dimen/hud_width"
+        app:matProg_progressIndeterminate="true" />
+```
+```java
+ProgressWheel hud = (ProgressWheel)findViewById(R.id.hud);
+hud.spin();
+hud.stopSpinning();
+```
