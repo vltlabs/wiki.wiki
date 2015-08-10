@@ -1,4 +1,30 @@
 # Libraries
+Usage of following libraries is compulsory due to their usefulness: [Butter Knife].
+
+## Dependency Injections
+### [Butter Knife](http://jakewharton.github.io/butterknife)
+View "injection" library for Android.
+```gradle
+compile 'com.jakewharton:butterknife:7.0.1'
+```
+```xml
+<com.pnikosis.materialishprogress.ProgressWheel
+        android:id="@+id/hud" />
+```
+```java
+public class MyActivity extends AppCompatActivity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(layout());
+        ButterKnife.bind(this);
+        // use your views
+        hud.spin();
+    }
+    @Bind(R.id.hud)
+    ProgressWheel hud;
+}
+```
 
 ## Events
 ### [EventBus](https://github.com/greenrobot/EventBus)
