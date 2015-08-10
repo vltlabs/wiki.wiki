@@ -1,5 +1,5 @@
 # Libraries
-Usage of following libraries is compulsory due to their usefulness: [Butter Knife].
+Usage of following libraries is compulsory due to their usefulness: [Butter Knife](#butter-knife).
 
 ## Dependency Injections
 ### [Butter Knife](http://jakewharton.github.io/butterknife)
