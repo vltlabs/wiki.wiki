@@ -44,6 +44,7 @@ Xcode by default creates bad project structure, you should change it to somethin
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Your images inside xcassets.
 
 # Libraries
+Usage of following libraries is recommended: [Eventer](#eventer), [FutureKit](#futurekit).
 
 ## Contacts
 ### [APAddressBook](https://github.com/Alterplay/APAddressBook)

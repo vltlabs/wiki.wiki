@@ -1,6 +1,8 @@
 # Libraries
 Usage of following libraries is compulsory due to their usefulness: [Butter Knife](#butter-knife).
 
+Usage of following libraries is recommended: [EventBus](#eventbus), [JDeferred](#jdeferred), [Logger](#logger).
+
 ## Dependency Injections
 ### [Butter Knife](http://jakewharton.github.io/butterknife)
 View "injection" library for Android.
@@ -97,4 +99,14 @@ compile 'com.pnikosis:materialish-progress:1.5'
 ProgressWheel hud = (ProgressWheel)findViewById(R.id.hud);
 hud.spin();
 hud.stopSpinning();
+```
+
+## Loggers
+### [Logger](https://github.com/orhanobut/logger)
+Simple, pretty and powerful logger for Android.
+```gradle
+compile 'com.orhanobut:logger:1.10'
+```
+```java
+Logger.d("some string");
 ```
