@@ -107,7 +107,14 @@ GET("/venues/search", params: params, successHandler: { response in
 }
 ```
 
-### HUD
+### HUDs, alerts, messages
+#### [CRToast](https://github.com/cruffenach/CRToast)
+A modern iOS toast view that can fit your notification needs.
+```swift
+let params = [kCRToastTextKey: message, kCRToastBackgroundColorKey: UIColor.fromHex(0x98DB23), kCRToastTextColorKey: UIColor.whiteColor()]
+CRToastManager.showNotificationWithOptions(params, apperanceBlock: nil, completionBlock: nil)
+```
+
 #### [SVProgressHUD](https://github.com/TransitApp/SVProgressHUD)
 A clean and lightweight progress HUD for your iOS app.
 ```swift

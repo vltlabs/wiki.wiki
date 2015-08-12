@@ -3,7 +3,39 @@
 ## Libraries
 Usage of following libraries is compulsory due to their usefulness: [Butter Knife](#butter-knife).
 
-Usage of following libraries is recommended: [EventBus](#eventbus), [JDeferred](#jdeferred), [Logger](#logger).
+Usage of following libraries is recommended: [EventBus](#eventbus), [JDeferred](#jdeferred), [Logger](#logger), [Realm](#realm).
+
+### Database, persistence, cache
+#### [Realm](https://realm.io/docs/java/latest)
+Mobile database: a replacement for SQLite & Core Data.
+```gradle
+compile 'io.realm:realm-android:0.82.1'
+```
+```java
+public class MyApplication extends Application {
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        RealmConfiguration realmConfig = new RealmConfiguration.Builder(context)
+                .migration(new RealmMigration() {
+                    @Override
+                    public long execute(Realm realm, long version) {
+                        final File file = new File(realm.getPath());
+                        file.delete();
+                        return version;
+                    }
+                }).build();
+        Realm.setDefaultConfiguration(realmConfig);
+    }
+}
+// in some another method
+final Realm realm = Realm.getDefaultInstance();
+realm.beginTransaction();
+final User user = realm.createObject(User.class);
+user.setId("100500");
+user.setEmail("test@gmail.com");
+realm.commitTransaction();
+```
 
 ### Dependency Injections
 #### [Butter Knife](http://jakewharton.github.io/butterknife)
