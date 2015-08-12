@@ -1,10 +1,12 @@
-# Libraries
+# Android
+
+## Libraries
 Usage of following libraries is compulsory due to their usefulness: [Butter Knife](#butter-knife).
 
 Usage of following libraries is recommended: [EventBus](#eventbus), [JDeferred](#jdeferred), [Logger](#logger).
 
-## Dependency Injections
-### [Butter Knife](http://jakewharton.github.io/butterknife)
+### Dependency Injections
+#### [Butter Knife](http://jakewharton.github.io/butterknife)
 View "injection" library for Android.
 ```gradle
 compile 'com.jakewharton:butterknife:7.0.1'
@@ -28,8 +30,8 @@ public class MyActivity extends AppCompatActivity {
 }
 ```
 
-## Events
-### [EventBus](https://github.com/greenrobot/EventBus)
+### Events
+#### [EventBus](https://github.com/greenrobot/EventBus)
 Android optimized event bus that simplifies communication between Activities, Fragments, Threads, Services, etc.
 ```gradle
 compile 'de.greenrobot:eventbus:2.4.0'
@@ -55,12 +57,12 @@ public abstract class OneActivity extends AppCompatActivity {
 }
 ```
 
-## Futures, callbacks
-### [JDeferred](https://github.com/jdeferred/jdeferred)
+### Futures, callbacks
+#### [JDeferred](https://github.com/jdeferred/jdeferred)
 Java Deferred/Promise library similar to JQuery's Deferred Object.
 
-## HTTP
-### [Ion](https://github.com/koush/ion)
+### HTTP
+#### [Ion](https://github.com/koush/ion)
 Android Asynchronous Networking and Image Loading.
 ```gradle
 compile 'com.koushikdutta.ion:ion:2.1.6'
@@ -75,8 +77,8 @@ Ion.with(context).load("GET", url)
              });
 ```
 
-## HUD
-### [Materialish-progress](https://github.com/pnikosis/materialish-progress)
+### HUD
+#### [Materialish-progress](https://github.com/pnikosis/materialish-progress)
 A material style progress wheel compatible with 2.3.
 ```gradle
 compile 'com.pnikosis:materialish-progress:1.5'
@@ -101,8 +103,8 @@ hud.spin();
 hud.stopSpinning();
 ```
 
-## Loggers
-### [Logger](https://github.com/orhanobut/logger)
+### Loggers
+#### [Logger](https://github.com/orhanobut/logger)
 Simple, pretty and powerful logger for Android.
 ```gradle
 compile 'com.orhanobut:logger:1.10'

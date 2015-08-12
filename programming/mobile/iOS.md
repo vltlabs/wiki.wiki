@@ -1,4 +1,6 @@
-# Project structure
+# iOS
+
+## Project structure
 Xcode by default creates bad project structure, you should change it to something like this.
 
 **└ src**
@@ -43,11 +45,11 @@ Xcode by default creates bad project structure, you should change it to somethin
 
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Your images inside xcassets.
 
-# Libraries
+## Libraries
 Usage of following libraries is recommended: [Eventer](#eventer), [FutureKit](#futurekit).
 
-## Contacts
-### [APAddressBook](https://github.com/Alterplay/APAddressBook)
+### Contacts
+#### [APAddressBook](https://github.com/Alterplay/APAddressBook)
 Wrapper on AddressBook.framework that gives easy access to native address book without pain in a head.
 ```swift
 let addressBook = APAddressBook()
@@ -56,24 +58,24 @@ addressBook.loadContacts { (contacts, error) in
 }
 ```
 
-## Events
-### [Eventer](https://github.com/stanislavfeldman/Eventer)
+### Events
+#### [Eventer](https://github.com/stanislavfeldman/Eventer)
 Type-safe publish/subscribe to enum events in Swift.
 ```swift
 Eventer.subscribe(Events.User.Followed, action: self.onNeedToReload)
 Eventer.publish(Events.User.Followed)
 ```
 
-## Extensions
-### [ExSwift](https://github.com/pNre/ExSwift)
+### Extensions
+#### [ExSwift](https://github.com/pNre/ExSwift)
 A set of Swift extensions for standard types and classes.
 ```swift
 let array = [1, 2, 3, 4, 5]
 array.find(3)
 ```
 
-## Futures, callbacks
-### [FutureKit](https://github.com/FutureKit/FutureKit)
+### Futures, callbacks
+#### [FutureKit](https://github.com/FutureKit/FutureKit)
 A Swift based Future/Promises Library for IOS and OS X.
 ```swift
 class MyClass {
@@ -94,8 +96,8 @@ MyClass.getSmth()
 }
 ```
 
-## HTTP
-### [Net](https://github.com/nghialv/Net)
+### HTTP
+#### [Net](https://github.com/nghialv/Net)
 Http Request wrapper written in Swift.
 ```swift
 let net = Net(baseUrlString: "https://api.foursquare.com/v2")
@@ -105,16 +107,16 @@ GET("/venues/search", params: params, successHandler: { response in
 }
 ```
 
-## HUD
-### [SVProgressHUD](https://github.com/TransitApp/SVProgressHUD)
+### HUD
+#### [SVProgressHUD](https://github.com/TransitApp/SVProgressHUD)
 A clean and lightweight progress HUD for your iOS app.
 ```swift
 SVProgressHUD.showWithStatus("Saving...")
 SVProgressHUD.dismiss()
 ```
 
-## Images
-### [SDWebImage](https://github.com/rs/SDWebImage)
+### Images
+#### [SDWebImage](https://github.com/rs/SDWebImage)
 Asynchronous image downloader with cache support as a UIImageView category.
 ```swift
 photoView.sd_setImageWithURL(NSURL(string: photo))

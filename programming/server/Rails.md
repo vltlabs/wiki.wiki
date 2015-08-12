@@ -1,1 +1,1 @@
-#Rails tips and tricks
+#Rails
