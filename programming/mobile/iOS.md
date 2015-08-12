@@ -58,6 +58,17 @@ addressBook.loadContacts { (contacts, error) in
 }
 ```
 
+### Database, persistence, cache
+#### [Realm](https://realm.io/docs/objc/latest)
+Mobile database: a replacement for SQLite & Core Data.
+```swift
+let realm = RLMRealm.defaultRealm()
+realm.beginWriteTransaction()
+let obj = createOrUpdateInDefaultRealmWithValue(["id":"1"])
+obj.name = "test name"
+realm.commitWriteTransaction()
+```
+
 ### Events
 #### [Eventer](https://github.com/stanislavfeldman/Eventer)
 Type-safe publish/subscribe to enum events in Swift.
