@@ -46,7 +46,27 @@ Xcode by default creates bad project structure, you should change it to somethin
 &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp; Your images inside xcassets.
 
 ## Libraries
-Usage of following libraries is recommended: [Eventer](#eventer), [FutureKit](#futurekit).
+Usage of following libraries is compulsory due to their usefulness: [Crashlytics](#crashlytics).
+
+Usage of following libraries is recommended: [Eventer](#eventer), [Flurry](#flurry),  [FutureKit](#futurekit), [Realm](#realm).
+
+### Analytics, crash reports
+#### [Flurry](http://www.flurry.com/solutions/analytics)
+Integrate Flurry Analytics in five minutes to get basic insights into your users and app performance, or set up advanced analysis of complex events to get a deep understanding of everything your users are doing.
+```swift
+func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
+        Flurry.startSession(flurryApplicationKey)
+}
+```
+
+#### [Crashlytics](https://get.fabric.io/crashlytics)
+The most powerful, yet lightest weight crash reporting solution.
+```swift
+func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
+        Fabric.with([Crashlytics()])
+}
+```
+
 
 ### Contacts
 #### [APAddressBook](https://github.com/Alterplay/APAddressBook)

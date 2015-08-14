@@ -1,9 +1,50 @@
 # Android
 
 ## Libraries
-Usage of following libraries is compulsory due to their usefulness: [Butter Knife](#butter-knife).
+Usage of following libraries is compulsory due to their usefulness: [Butter Knife](#butter-knife), [Crashlytics](#crashlytics).
 
-Usage of following libraries is recommended: [EventBus](#eventbus), [JDeferred](#jdeferred), [Logger](#logger), [Realm](#realm).
+Usage of following libraries is recommended: [EventBus](#eventbus), [JDeferred](#jdeferred), [Flurry](#flurry), [Logger](#logger), [Realm](#realm).
+
+### Analytics, crash reports
+#### [Flurry](http://www.flurry.com/solutions/analytics)
+Integrate Flurry Analytics in five minutes to get basic insights into your users and app performance, or set up advanced analysis of complex events to get a deep understanding of everything your users are doing.
+```java
+public class MyApplication extends Application {
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        FlurryAgent.init(this, MY_FLURRY_APIKEY);
+    }
+}
+```
+
+#### [Crashlytics](https://get.fabric.io/crashlytics)
+The most powerful, yet lightest weight crash reporting solution.
+```gradle
+buildscript {
+    dependencies {
+        classpath 'io.fabric.tools:gradle:1.+'
+    }
+}
+apply plugin: 'io.fabric'
+repositories {
+    maven { url 'https://maven.fabric.io/public' }
+}
+dependencies {
+  compile('com.crashlytics.sdk.android:crashlytics:2.5.0@aar') {
+        transitive = true;
+    }
+}
+```
+```java
+public class MyApplication extends Application {
+    @Override
+    public void onCreate() {
+        super.onCreate();
+        Fabric.with(this, new Crashlytics());
+    }
+}
+```
 
 ### Database, persistence, cache
 #### [Realm](https://realm.io/docs/java/latest)
