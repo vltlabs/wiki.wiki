@@ -46,6 +46,7 @@
 * Angular
 
 # Delivery
+* Check with PM to make sure pertinent paperwork has already been processed prior to handover
 * Promote current staging to production
 * Create new staging if development is to continue
 * Hand over production heroku dyno
