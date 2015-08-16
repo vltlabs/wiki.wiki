@@ -10,6 +10,24 @@
     * login : admin@xxx.com
     * password : xxx123!
 
+# Starting projects
+* Always use latest stable ruby and rails
+* Always use ~> for the rails version, e.g. gem 'rails' '~> 4.1.3'
+* Choose a database (postgres, mongodb)
+* Create new app without minitest (We use rspec) and with PostgreSQL
+* rails new -T app_name --database=postgresql
+* Set up config/database.yml => config/database.yml.sample
+* Set up .ruby-version and .ruby-gemset
+* Set up git
+
+# Set up test
+* Set up [`rspec`](https://github.com/rspec/rspec-rails)
+* `rails generate rspec:install`
+* Set up [`database-cleaner`](https://github.com/DatabaseCleaner/database_cleaner)
+* Set up [`guard`](https://github.com/guard/guard-rspec)
+* `bundle exec guard init`
+
+
 # Style guide
 * Ruby Style Guide https://github.com/bbatsov/ruby-style-guide
 * Rails Style Guide https://github.com/bbatsov/rails-style-guide
