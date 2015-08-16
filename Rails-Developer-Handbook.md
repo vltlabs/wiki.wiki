@@ -10,6 +10,12 @@
     * login : admin@xxx.com
     * password : xxx123!
 
+# Project setup guide
+* We use Heroku for our staging and production servers, both run on free tiers.
+* Production dynos are handed over to clients.
+* Setup a trello board using the VLT Labs project template, invite stakeholders to trello board
+* Setup Slack channels, invite stakeholders to trello board
+
 # The case for Heroku
 * We work with startups that regularly do not have devops capabilities
 * We work with startups that might have devops capabilities but might not want to dedicate the resources to devops, because devops in this case is also their Lead Developer + CTO 
