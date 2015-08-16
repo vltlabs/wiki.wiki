@@ -24,8 +24,6 @@
 * Set up [`rspec`](https://github.com/rspec/rspec-rails)
 * `rails generate rspec:install`
 * Set up [`database-cleaner`](https://github.com/DatabaseCleaner/database_cleaner)
-* Set up [`guard`](https://github.com/guard/guard-rspec)
-* `bundle exec guard init`
 
 
 # Style guide
