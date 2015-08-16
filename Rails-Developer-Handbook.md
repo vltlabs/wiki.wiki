@@ -11,8 +11,7 @@
     * password : xxx123!
 
 # Project setup guide
-* We use Heroku for our staging and production servers, both run on free tiers.
-* Production dynos are handed over to clients.
+* Use Heroku for staging server, configure both to run on free dynos.
 * Setup a trello board using the VLT Labs project template, invite stakeholders to trello board
 * Setup Slack channels, invite stakeholders to trello board
 
@@ -46,3 +45,10 @@
 # Front end JS framework
 * Angular
 
+# Delivery
+* Promote current staging to production
+* Create new staging if development is to continue
+* Hand over production heroku dyno
+* Hand over keys for 3rd party providers that are not apps provided by Heroku like Braintree
+* Copy Trello board to client
+* Clone repo of code to client
