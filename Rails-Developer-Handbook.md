@@ -10,6 +10,10 @@
     * login : admin@xxx.com
     * password : xxx123!
 
+# The case for Heroku
+* We work with startups that regularly do not have devops capabilities
+* We work with startups that might have devops capabilities but might not want to dedicate the resources to devops, because devops in this case is also their Lead Developer + CTO 
+
 # Starting projects
 * Always use latest stable ruby and rails
 * Always use ~> for the rails version, e.g. gem 'rails' '~> 4.1.3'
