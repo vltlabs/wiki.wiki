@@ -25,3 +25,4 @@ The Engineering team at VLT Labs operates using a gemset whitelist for rails dev
 * bcrypt
 * database cleaner
 * annotate
+* rails_admin
