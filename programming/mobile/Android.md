@@ -2,7 +2,7 @@
 
 ## Language
 Android applications are written primarily in [Kotlin](http://kotlinlang.org/docs/tutorials/kotlin-android.html) language. You can mix Kotlin and Java in the same project.
-Some libraries (ex. [Butter Knife](#butter-knife)) do not work with Kotlin, so you can write class in Java. But instead of Butter Knife you can and should use [Kotlin Android Extensions](http://kotlinlang.org/docs/tutorials/android-plugin.html).
+Some libraries (ex. [Butter Knife](#butter-knife), [Realm](#realm)) do not work with Kotlin, so you can write class in Java. But instead of Butter Knife you can and should use [Kotlin Android Extensions](http://kotlinlang.org/docs/tutorials/android-plugin.html).
 ```gradle
 buildscript {
     repositories {
@@ -20,9 +20,9 @@ dependencies {
 ```
 
 ## Libraries
-Usage of following libraries is compulsory due to their usefulness: [Butter Knife](#butter-knife), [Crashlytics](#crashlytics).
+Usage of following libraries is compulsory due to their usefulness: [Crashlytics](#crashlytics).
 
-Usage of following libraries is recommended: [EventBus](#eventbus), [JDeferred](#jdeferred), [Flurry](#flurry), [Logger](#logger), [Realm](#realm).
+Usage of following libraries is recommended: [Butter Knife](#butter-knife), [EventBus](#eventbus), [JDeferred](#jdeferred), [Flurry](#flurry), [Logger](#logger), [Realm](#realm).
 
 ### Analytics, crash reports
 #### [Flurry](http://www.flurry.com/solutions/analytics)
@@ -68,6 +68,7 @@ public class MyApplication extends Application {
 ### Database, persistence, cache
 #### [Realm](https://realm.io/docs/java/latest)
 Mobile database: a replacement for SQLite & Core Data.
+It does not work with Kotlin, use Java model classes.
 ```gradle
 compile 'io.realm:realm-android:0.82.1'
 ```
@@ -120,6 +121,7 @@ public class MyActivity extends AppCompatActivity {
 
 #### [Butter Knife](http://jakewharton.github.io/butterknife)
 View "injection" library for Android.
+It does not work with Kotlin, use [Kotlin Android Extensions](#kotlin-android-extensions).
 ```gradle
 compile 'com.jakewharton:butterknife:7.0.1'
 ```
@@ -189,7 +191,7 @@ Ion.with(context).load("GET", url)
              });
 ```
 
-### HUD
+### HUD, messages
 #### [Materialish-progress](https://github.com/pnikosis/materialish-progress)
 A material style progress wheel compatible with 2.3.
 ```gradle
@@ -215,6 +217,17 @@ hud.spin();
 hud.stopSpinning();
 ```
 
+#### [Snackbar](https://github.com/nispok/snackbar)
+Android Library that implements Snackbars from Google's Material Design documentation. It works better than Snackbar from Google support library.
+```gradle
+compile 'com.nispok:snackbar:2.11.0'
+```
+```java
+SnackbarManager.show(Snackbar.with(activity)
+	.text(message)
+	.color(Color.BLUE))
+```
+
 ### Loggers
 #### [Logger](https://github.com/orhanobut/logger)
 Simple, pretty and powerful logger for Android.
@@ -223,6 +236,18 @@ compile 'com.orhanobut:logger:1.10'
 ```
 ```java
 Logger.d("some string");
+```
+
+### User interface
+#### [Android-validation-komensky](https://github.com/inmite/android-validation-komensky)
+A simple library for validating user input in forms using annotations. 
+It does not work with Kotlin, use Java classes.
+```gradle
+compile 'eu.inmite.android.lib:android-validation-komensky:0.9.4@aar'
+```
+```java
+@RegExp(value = RegExp.EMAIL, messageId = "Not email!", order = 0)
+EditText emailEdit;
 ```
 
 ## Testing
