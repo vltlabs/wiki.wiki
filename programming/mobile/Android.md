@@ -1,5 +1,24 @@
 # Android
 
+## Language
+Android applications are written primarily in [Kotlin](http://kotlinlang.org/docs/tutorials/kotlin-android.html) language. You can mix Kotlin and Java in the same project.
+Some libraries (ex. [Butter Knife](#butter-knife)) do not work with Kotlin, so you can write class in Java. But instead of Butter Knife you can and should use [Kotlin Android Extensions](http://kotlinlang.org/docs/tutorials/android-plugin.html).
+```gradle
+buildscript {
+    repositories {
+        jcenter()
+    }
+    dependencies {
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:0.12.1230'
+        classpath 'org.jetbrains.kotlin:kotlin-android-extensions:0.12.1230'
+    }
+}
+apply plugin: 'kotlin-android'
+dependencies {
+    compile 'org.jetbrains.kotlin:kotlin-stdlib:0.12.1230'
+}
+```
+
 ## Libraries
 Usage of following libraries is compulsory due to their usefulness: [Butter Knife](#butter-knife), [Crashlytics](#crashlytics).
 
@@ -79,6 +98,26 @@ realm.commitTransaction();
 ```
 
 ### Dependency Injections
+####  [Kotlin Android Extensions](http://kotlinlang.org/docs/tutorials/android-plugin.html)
+Various extensions facilitating Android development in Kotlin.
+```xml
+<com.pnikosis.materialishprogress.ProgressWheel
+        android:id="@+id/hud" />
+```
+```java
+import kotlinx.android.synthetic.my_activity.*
+public class MyActivity extends AppCompatActivity {
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(layout());
+        // name of variable is the same as id in xml
+        hud.spin();
+    }
+    ProgressWheel hud;
+}
+```
+
 #### [Butter Knife](http://jakewharton.github.io/butterknife)
 View "injection" library for Android.
 ```gradle
