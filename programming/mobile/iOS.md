@@ -89,6 +89,20 @@ obj.name = "test name"
 realm.commitWriteTransaction()
 ```
 
+### Demo, debug
+#### [COSTouchVisualizer](https://github.com/conopsys/COSTouchVisualizer)
+Visualize touches, gestures and long presses on your iPhone or iPad.
+```swift
+// add DEMO flag in Debug build parameters and run this code in AppDelegate didFinishLaunchingWithOptions
+#if DEMO
+var bounds = UIScreen.mainScreen().bounds
+if UIDevice.currentDevice().userInterfaceIdiom == UIUserInterfaceIdiom.Pad && !UIInterfaceOrientationIsLandscape(UIApplication.sharedApplication().statusBarOrientation) {
+	bounds.size = CGSizeMake(bounds.size.height, bounds.size.width)
+}
+window = COSTouchVisualizerWindow(frame: bounds)
+#endif
+```
+
 ### Events
 #### [Eventer](https://github.com/stanislavfeldman/Eventer)
 Type-safe publish/subscribe to enum events in Swift.
