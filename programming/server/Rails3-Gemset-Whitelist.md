@@ -1,4 +1,4 @@
-# Gemset Whitelist
+# Rails gemset whitelist
 
 The Engineering team at VLT Labs operates using a gemset whitelist for rails development, the following is the whitelist.
 

@@ -1,5 +1,5 @@
-#Rails
+# Rails
 
-* [Rails Developer Handbook](Rails-Developer-Handbook)
-* [Engineering Process](Engineering-Process)
-* [Gemset Whitelist](Gemset-Whitelist)
+* [General guide](Rails1-General-Guide)
+* [Engineering process](Rails2-Engineering-Process)
+* [Gemset whitelist](Rails3-Gemset-Whitelist)
