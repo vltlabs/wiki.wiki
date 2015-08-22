@@ -1,31 +1,10 @@
-# Android
-
-## Language
-Android applications are written primarily in [Kotlin](http://kotlinlang.org/docs/tutorials/kotlin-android.html) language. You can mix Kotlin and Java in the same project.
-Some libraries (ex. [Butter Knife](#butter-knife), [Realm](#realm)) do not work with Kotlin, so you can write class in Java. But instead of Butter Knife you can and should use [Kotlin Android Extensions](http://kotlinlang.org/docs/tutorials/android-plugin.html).
-```gradle
-buildscript {
-    repositories {
-        jcenter()
-    }
-    dependencies {
-        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:0.12.1230'
-        classpath 'org.jetbrains.kotlin:kotlin-android-extensions:0.12.1230'
-    }
-}
-apply plugin: 'kotlin-android'
-dependencies {
-    compile 'org.jetbrains.kotlin:kotlin-stdlib:0.12.1230'
-}
-```
-
-## Libraries
+# Android libraries
 Usage of following libraries is compulsory due to their usefulness: [Crashlytics](#crashlytics).
 
 Usage of following libraries is recommended: [Butter Knife](#butter-knife), [EventBus](#eventbus), [JDeferred](#jdeferred), [Flurry](#flurry), [Logger](#logger), [Realm](#realm).
 
-### Analytics, crash reports
-#### [Flurry](http://www.flurry.com/solutions/analytics)
+## Analytics, crash reports
+### [Flurry](http://www.flurry.com/solutions/analytics)
 Integrate Flurry Analytics in five minutes to get basic insights into your users and app performance, or set up advanced analysis of complex events to get a deep understanding of everything your users are doing.
 ```java
 public class MyApplication extends Application {
@@ -37,7 +16,7 @@ public class MyApplication extends Application {
 }
 ```
 
-#### [Crashlytics](https://get.fabric.io/crashlytics)
+### [Crashlytics](https://get.fabric.io/crashlytics)
 The most powerful, yet lightest weight crash reporting solution.
 ```gradle
 buildscript {
@@ -65,8 +44,8 @@ public class MyApplication extends Application {
 }
 ```
 
-### Database, persistence, cache
-#### [Realm](https://realm.io/docs/java/latest)
+## Database, persistence, cache
+### [Realm](https://realm.io/docs/java/latest)
 Mobile database: a replacement for SQLite & Core Data.
 It does not work with Kotlin, use Java model classes.
 ```gradle
@@ -98,8 +77,8 @@ user.setEmail("test@gmail.com");
 realm.commitTransaction();
 ```
 
-### Dependency Injections
-####  [Kotlin Android Extensions](http://kotlinlang.org/docs/tutorials/android-plugin.html)
+## Dependency Injections
+###  [Kotlin Android Extensions](http://kotlinlang.org/docs/tutorials/android-plugin.html)
 Various extensions facilitating Android development in Kotlin.
 ```xml
 <com.pnikosis.materialishprogress.ProgressWheel
@@ -119,7 +98,7 @@ public class MyActivity extends AppCompatActivity {
 }
 ```
 
-#### [Butter Knife](http://jakewharton.github.io/butterknife)
+### [Butter Knife](http://jakewharton.github.io/butterknife)
 View "injection" library for Android.
 It does not work with Kotlin, use [Kotlin Android Extensions](#kotlin-android-extensions).
 ```gradle
@@ -144,8 +123,8 @@ public class MyActivity extends AppCompatActivity {
 }
 ```
 
-### Events
-#### [EventBus](https://github.com/greenrobot/EventBus)
+## Events
+### [EventBus](https://github.com/greenrobot/EventBus)
 Android optimized event bus that simplifies communication between Activities, Fragments, Threads, Services, etc.
 ```gradle
 compile 'de.greenrobot:eventbus:2.4.0'
@@ -171,12 +150,12 @@ public abstract class OneActivity extends AppCompatActivity {
 }
 ```
 
-### Futures, callbacks
-#### [JDeferred](https://github.com/jdeferred/jdeferred)
+## Futures, callbacks
+### [JDeferred](https://github.com/jdeferred/jdeferred)
 Java Deferred/Promise library similar to JQuery's Deferred Object.
 
-### HTTP
-#### [Ion](https://github.com/koush/ion)
+## HTTP
+### [Ion](https://github.com/koush/ion)
 Android Asynchronous Networking and Image Loading.
 ```gradle
 compile 'com.koushikdutta.ion:ion:2.1.6'
@@ -191,8 +170,8 @@ Ion.with(context).load("GET", url)
              });
 ```
 
-### HUD, messages
-#### [Materialish-progress](https://github.com/pnikosis/materialish-progress)
+## HUD, messages
+### [Materialish-progress](https://github.com/pnikosis/materialish-progress)
 A material style progress wheel compatible with 2.3.
 ```gradle
 compile 'com.pnikosis:materialish-progress:1.5'
@@ -217,7 +196,7 @@ hud.spin();
 hud.stopSpinning();
 ```
 
-#### [Snackbar](https://github.com/nispok/snackbar)
+### [Snackbar](https://github.com/nispok/snackbar)
 Android Library that implements Snackbars from Google's Material Design documentation. It works better than Snackbar from Google support library.
 ```gradle
 compile 'com.nispok:snackbar:2.11.0'
@@ -228,8 +207,8 @@ SnackbarManager.show(Snackbar.with(activity)
 	.color(Color.BLUE))
 ```
 
-### Loggers
-#### [Logger](https://github.com/orhanobut/logger)
+## Loggers
+### [Logger](https://github.com/orhanobut/logger)
 Simple, pretty and powerful logger for Android.
 ```gradle
 compile 'com.orhanobut:logger:1.10'
@@ -238,8 +217,8 @@ compile 'com.orhanobut:logger:1.10'
 Logger.d("some string");
 ```
 
-### User interface
-#### [Android-validation-komensky](https://github.com/inmite/android-validation-komensky)
+## User interface
+### [Android-validation-komensky](https://github.com/inmite/android-validation-komensky)
 A simple library for validating user input in forms using annotations. 
 It does not work with Kotlin, use Java classes.
 ```gradle
@@ -249,11 +228,3 @@ compile 'eu.inmite.android.lib:android-validation-komensky:0.9.4@aar'
 @RegExp(value = RegExp.EMAIL, messageId = "Not email!", order = 0)
 EditText emailEdit;
 ```
-
-## Testing
-Android Studio has built-in support of JUnit tests.
-
-[Article1](http://tools.android.com/tech-docs/unit-testing-support) [Article2](http://blog.blundell-apps.com/how-to-run-robolectric-junit-tests-in-android-studio)
-
-### [Robolectric](http://robolectric.org/getting-started)
-Unit test framework that de-fangs the Android SDK jar so you can test-drive the development of your Android app.
