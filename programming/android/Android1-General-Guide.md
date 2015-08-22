@@ -1,4 +1,6 @@
-#Android programming language
+# Android general guide
+
+## Programming language
 Android applications are written primarily in [Kotlin](http://kotlinlang.org/docs/tutorials/kotlin-android.html) language. You can mix Kotlin and Java in the same project.
 Some libraries (ex. [Butter Knife](#butter-knife), [Realm](#realm)) do not work with Kotlin, so you can write class in Java. But instead of Butter Knife you can and should use [Kotlin Android Extensions](http://kotlinlang.org/docs/tutorials/android-plugin.html).
 ```gradle
@@ -16,3 +18,11 @@ dependencies {
     compile 'org.jetbrains.kotlin:kotlin-stdlib:0.12.1230'
 }
 ```
+
+## Android testing
+Android Studio has built-in support of JUnit tests.
+
+[Article1](http://tools.android.com/tech-docs/unit-testing-support) [Article2](http://blog.blundell-apps.com/how-to-run-robolectric-junit-tests-in-android-studio)
+
+### [Robolectric](http://robolectric.org/getting-started)
+Unit test framework that de-fangs the Android SDK jar so you can test-drive the development of your Android app.
