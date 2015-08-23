@@ -1,7 +1,5 @@
 # iOS libraries
-Usage of following libraries is compulsory due to their usefulness: [Crashlytics](#crashlytics).
-
-Usage of following libraries is recommended: [Eventer](#eventer), [Flurry](#flurry),  [FutureKit](#futurekit), [Realm](#realm).
+Usage of following libraries is recommended: [Crashlytics](#crashlytics), [Eventer](#eventer), [Flurry](#flurry),  [Bolts](#bolts), [Realm](#realm).
 
 ## Analytics, crash reports
 ### [Flurry](http://www.flurry.com/solutions/analytics)
@@ -73,24 +71,29 @@ array.find(3)
 ```
 
 ## Futures, callbacks
-### [FutureKit](https://github.com/FutureKit/FutureKit)
-A Swift based Future/Promises Library for IOS and OS X.
+### [Bolts](https://github.com/BoltsFramework/Bolts-iOS)
+Bolts is a collection of low-level libraries designed to make developing mobile apps easier made by Facebook team.
 ```swift
 class MyClass {
-	class func getSmth() -> Future<Int> {
-		let promise = Promise<Int>()
+	class func getSmth() -> BFTask {
+		let future = BFTaskCompletionSource()
 		SomeClass.methodWithCallback { (result) in
 			if result != nil {
-				promise.completeWithSuccess(result)			}
+				future.setResult(result)			}
 			else {
-				promise.completeWithFail("fail")			}		}
-		return promise
+				future.setError(NSError())			}		}
+		return future.task
 	}
 }
 MyClass.getSmth()
-.onSuccess(.Main) { (result) in
-}
-.onFail { _ in
+.continueWithBlock { (task) in
+    if task.error == nil && !task.cancelled {
+        // everything good, our result in task.result
+    }
+    else {
+        // error handling
+    }
+    return nil
 }
 ```
 

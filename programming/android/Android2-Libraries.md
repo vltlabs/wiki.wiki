@@ -1,7 +1,5 @@
 # Android libraries
-Usage of following libraries is compulsory due to their usefulness: [Crashlytics](#crashlytics).
-
-Usage of following libraries is recommended: [Butter Knife](#butter-knife), [EventBus](#eventbus), [JDeferred](#jdeferred), [Flurry](#flurry), [Logger](#logger), [Realm](#realm).
+Usage of following libraries is recommended: [Butter Knife](#butter-knife), [Crashlytics](#crashlytics), [EventBus](#eventbus), [JDeferred](#jdeferred), [Flurry](#flurry), [Logger](#logger), [Realm](#realm).
 
 ## Analytics, crash reports
 ### [Flurry](http://www.flurry.com/solutions/analytics)
