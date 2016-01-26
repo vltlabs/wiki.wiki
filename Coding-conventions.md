@@ -1,6 +1,8 @@
-# Naming conventions
+# Coding conventions
 
-## Durations
+## Naming conventions
+
+### Durations
 All duration type variables are named this way XXX_duration, not period, not length etc. 
 
 For example:
