@@ -1,10 +1,12 @@
 # Coding conventions
 
-## Naming conventions
-
-### General guidelines
+## General guidelines
 
 Be explicit, it is better to call something long like sim_card_mb_size than size.
+
+## Javascript guidelines
+
+## Naming conventions
 
 ### Durations
 All duration type variables are named this way XXX_duration, not period, not length etc. 
