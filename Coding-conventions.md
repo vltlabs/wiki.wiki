@@ -6,6 +6,11 @@ Be explicit, it is better to call something long like sim_card_mb_size or simCar
 
 ## Javascript guidelines
 
+Braces go this way
+
+    if(chicken_rice == true){
+    }
+
 ## Naming conventions
 
 ### Durations
