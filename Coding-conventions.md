@@ -8,7 +8,8 @@ Be explicit, it is better to call something long like sim_card_mb_size or simCar
 
 Braces go this way
 
-    if(chicken_rice == true){
+    if ( chicken_rice == true ) {
+        // love chicken rice
     }
 
 ## Naming conventions
