@@ -16,3 +16,5 @@ Here you will find best practices, tips and tricks for your work.
 #####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [General guide](Rails1-General-Guide)
 #####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Engineering process](Rails2-Engineering-Process)
 #####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Gemset whitelist](Rails3-Gemset-Whitelist)
+#####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Heroku Setup SOP](Rails-Heroku-SOP)
+#####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Heroku To Ubuntu](Heroku-To-Ubuntu)
