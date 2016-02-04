@@ -11,6 +11,6 @@
 ###&nbsp;&nbsp;&nbsp;&nbsp; [Rails](Rails)
 ####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [General guide](Rails1-General-Guide)
 ####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Engineering process](Rails2-Engineering-Process)
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Gemset whitelist](Rails3-Gemset-Whitelist)
-####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Gemset whitelist](Rails3-Gemset-Whitelist)
+####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Rails Heroku Setup SOP](Rails-Heroku-SOP)
+####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Heroku Point To Ubuntu](Heroku-To-Ubuntu)
 ####&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [Gemset whitelist](Rails3-Gemset-Whitelist)
