@@ -14,7 +14,9 @@
 ## Migration Steps
 
 * Configure application to use new 3rd party API keys
+* Export an instance of current production data
 * Run integration and unit tests on new server
+* All tests need to pass
 * Put Heroku on maintenance mode
 * Extract latest database dump
 * Import database into new server
