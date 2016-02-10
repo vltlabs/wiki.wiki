@@ -11,13 +11,16 @@
     * password : xxx123!
 
 ## Project setup guide
-* Use Heroku for staging server, configure both to run on free dynos.
+* Use Heroku for staging server, configure the app to run on free dynos.
 * Setup a trello board using the VLT Labs project template, invite stakeholders to trello board
 * Setup Slack channels, invite stakeholders to trello board
 
 ## The case for Heroku
 * We work with startups that regularly do not have devops capabilities
 * We work with startups that might have devops capabilities but might not want to dedicate the resources to devops, because devops in this case is also their Lead Developer + CTO 
+
+## The case for moving off Heroku
+* It's cheaper for them in the long run
 
 ## Starting projects
 * Always use latest stable ruby and rails
