@@ -15,12 +15,16 @@
 * Setup a trello board using the VLT Labs project template, invite stakeholders to trello board
 * Setup Slack channels, invite stakeholders to trello board
 
+## Development
+* Use unicorn for development
+* DO NOT PUT YOUR PRODUCTION SERVER AS PROJECT WIDE GEM!
+
 ## Production deployment
 * Production deployment should be on a non Heroku platform like AWS or Digital Ocean.
 
 ## Starting projects
 * Always use latest stable ruby and rails
-* Always use ~> for the rails version, e.g. gem 'rails' '~> 4.1.3'
+* Always use ~> for the rails version, e.g. gem 'rails' '~> 5.0.0.1'
 * Choose a database (postgres, mongodb)
 * Create new app without minitest (We use rspec) and with PostgreSQL
 * rails new -T app_name --database=postgresql
