@@ -5,3 +5,4 @@
     1. Papertrail
     2. New Relic
     3. Sendgrid (for transactional emails)
+4. Use Puma as production server
