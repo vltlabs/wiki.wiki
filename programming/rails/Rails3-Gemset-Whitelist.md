@@ -7,6 +7,7 @@ The Engineering team at VLT Labs operates using a gemset whitelist for rails dev
 * devise
 * pundit
 * postgres
+* mysql2
 * paperclip
 * rails 12 factor
 * heroku deflater
