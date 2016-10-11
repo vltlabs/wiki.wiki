@@ -21,4 +21,6 @@
 * Extract latest database dump
 * Import database into new server
 * Point domain name to new IP address
+* Use Passenger for app server
+* Use Nginx as proxy server
 
