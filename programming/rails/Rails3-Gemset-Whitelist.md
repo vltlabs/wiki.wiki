@@ -16,6 +16,8 @@ The Engineering team at VLT Labs operates using a gemset whitelist for rails dev
 * coffeescript
 * aasm
 * rspec
+* fog
+* carrierwave
 * kaminari
 * aws-s3
 * active_record_serializer
