@@ -1,5 +1,3 @@
-# Front-end
-
 >"To do good front-end you need to make sure the app looks good and the code looks good."
 
 ### Preprocessors
