@@ -27,6 +27,6 @@ Android Studio has built-in support of JUnit tests.
 ### [Robolectric](http://robolectric.org/getting-started)
 Unit test framework that de-fangs the Android SDK jar so you can test-drive the development of your Android app.
 
-### Project Structure
+## Project Structure
 Android default project structure is ok, but not ideal, follow this instead
 [Android-CleanArchitecture](https://github.com/android10/Android-CleanArchitecture)
