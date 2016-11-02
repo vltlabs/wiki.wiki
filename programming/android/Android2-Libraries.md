@@ -229,3 +229,8 @@ compile 'eu.inmite.android.lib:android-validation-komensky:0.9.4@aar'
 EditText emailEdit;
 ```
 
+## Debugging
+### [Stetho by Facebook](http://facebook.github.io/stetho/)
+Stetho is a sophisticated debug bridge for Android applications. When enabled, developers have access to the Chrome Developer Tools feature natively part of the Chrome desktop browser. Developers can also choose to enable the optional dumpapp tool which offers a powerful command-line interface to application internals.
+Sample code on ion found [here](https://github.com/koush/AndroidAsync/tree/master/AndroidAsyncStetho) 
+
