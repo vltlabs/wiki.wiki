@@ -216,6 +216,8 @@ Logger.d("some string");
 ```
 
 ## User interface
+### [Android Saripaar v2 ](https://github.com/ragunathjawahar/android-saripaar)
+A good library for validating forms, should be usable in kotlin, it uses listeners
 ### [Android-validation-komensky](https://github.com/inmite/android-validation-komensky)
 A simple library for validating user input in forms using annotations. 
 It does not work with Kotlin, use Java classes.
@@ -226,3 +228,4 @@ compile 'eu.inmite.android.lib:android-validation-komensky:0.9.4@aar'
 @RegExp(value = RegExp.EMAIL, messageId = "Not email!", order = 0)
 EditText emailEdit;
 ```
+
